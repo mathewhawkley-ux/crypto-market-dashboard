@@ -29,4 +29,4 @@ for coin in data:
 df = pd.DataFrame(coins)
 
 #Step 6 - Display
-print(df.to_string())
+print(df.to_string(index=False))
